@@ -1,0 +1,9 @@
+:HL["/terrana/_next/static/chunks/2z0visfw4mj3g.css","style"]
+:HC["/",""]
+:HL["/terrana/_next/static/chunks/2bh_q81xtnpxd.css","style"]
+:HL["/terrana/_next/static/chunks/458e8-pa1nt82.css","style"]
+:HL["/terrana/sereno-light.png","image"]
+:HL["/terrana/sereno-dark.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"jalan","t":"oc","k":"en/2026-09","s":[]},"h":131168,"c":"$Q2"}]]
+0:{"b":"Hf8xC-KdK6WMG6z954spS","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
